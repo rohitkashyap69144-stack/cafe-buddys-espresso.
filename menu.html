@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu &amp; Prices | Cafe Buddy's Espresso, Patna</title>
+    <!-- Google Font for headings (normal and italic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap">
+    <!-- Our one external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.webp">
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <img src="images/logo.webp" alt="Cafe Buddy's Espresso logo" width="44" height="44">
+                <span class="brand-name">Cafe Buddy's Espresso <span>BORING ROAD · PATNA</span></span>
+            </a>
+            <button type="button" class="menu-toggle" id="menu-toggle">☰ Menu</button>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="btn btn-primary">Book a Table</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ========== PAGE BANNER WITH PHOTO ========== -->
+        <section class="page-banner">
+            <img class="banner-bg" src="images/banner-menu.webp" alt="The coffee counter with the espresso machine" width="1200" height="504">
+            <div class="container banner-content">
+                <span class="eyebrow">Menu</span>
+                <h1>Our <span class="accent">Menu</span></h1>
+                <p>Cold coffee, aged cold brews, hot chocolate and comfort food. Tap a category to filter.</p>
+            </div>
+        </section>
+
+        <!-- ========== MENU WITH FILTER ========== -->
+        <section class="section">
+            <div class="container">
+
+                <!-- Filter buttons: the value tells JavaScript which cards to show -->
+                <div class="filter-bar">
+                    <button type="button" class="filter-btn active" value="all"><img src="images/logo.webp" alt="All" width="56" height="56">All</button>
+                    <button type="button" class="filter-btn" value="cold-coffee"><img src="images/frappe.webp" alt="Cold Coffee" width="56" height="56">Cold Coffee</button>
+                    <button type="button" class="filter-btn" value="cold-brew"><img src="images/vietnamese-cold-brew.webp" alt="Cold Brew" width="56" height="56">Cold Brew</button>
+                    <button type="button" class="filter-btn" value="hot-chocolate"><img src="images/hot-chocolate.webp" alt="Hot Chocolate" width="56" height="56">Hot Chocolate</button>
+                    <button type="button" class="filter-btn" value="food"><img src="images/grilled-cheese.webp" alt="Food" width="56" height="56">Food</button>
+                </div>
+
+                <!-- Random pick feature -->
+                <div class="random-box">
+                    <button type="button" class="btn btn-primary" id="random-btn">Can't decide? Let Buddy pick 🎲</button>
+                    <p class="random-result" id="random-result"></p>
+                </div>
+
+                <div class="card-grid" id="menu-grid">
+                    <article class="card menu-card cold-coffee">
+                        <span class="menu-category">Cold Coffee</span>
+                        <div class="card-top">
+                            <h3>Buddy's Own Classic Frappe</h3>
+                            <span class="price">₹269</span>
+                        </div>
+                        <p>Our regular cold coffee, smooth and creamy.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-coffee">
+                        <span class="menu-category">Cold Coffee</span>
+                        <div class="card-top">
+                            <h3>Buddy's Own Strong Cold Coffee</h3>
+                            <span class="price">₹299</span>
+                        </div>
+                        <p>Bold, chilled brew for a refreshing caffeine kick.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-coffee">
+                        <span class="menu-category">Cold Coffee</span>
+                        <div class="card-top">
+                            <h3>Cold Irish</h3>
+                            <span class="price">₹299</span>
+                        </div>
+                        <p>Cold coffee with a dash of Irish flavour.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-coffee">
+                        <span class="menu-category">Cold Coffee</span>
+                        <div class="card-top">
+                            <h3>Cold Macchiato</h3>
+                            <span class="price">₹299</span>
+                        </div>
+                        <p>Iced milk topped with rich espresso for a bold, layered sip.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-coffee">
+                        <span class="menu-category">Cold Coffee</span>
+                        <div class="card-top">
+                            <h3>Tiramisu Frappe</h3>
+                            <span class="price">₹299</span>
+                        </div>
+                        <p>Blended coffee with tiramisu flavours, creamy and chilled.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-coffee">
+                        <span class="menu-category">Cold Coffee</span>
+                        <div class="card-top">
+                            <h3>Choco Frappe</h3>
+                            <span class="price">₹299</span>
+                        </div>
+                        <p>A heavenly blend of chocolatey richness and icy freshness.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-coffee">
+                        <span class="menu-category">Cold Coffee</span>
+                        <div class="card-top">
+                            <h3>Vanilla Frappe</h3>
+                            <span class="price">₹299</span>
+                        </div>
+                        <p>Icy sweetness with smooth vanilla.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-coffee">
+                        <span class="menu-category">Cold Coffee</span>
+                        <div class="card-top">
+                            <h3>Hazelnut Frappe</h3>
+                            <span class="price">₹299</span>
+                        </div>
+                        <p>Rich hazelnut blended into a chilled frappe.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-coffee">
+                        <span class="menu-category">Cold Coffee</span>
+                        <div class="card-top">
+                            <h3>Caramel Frappe</h3>
+                            <span class="price">₹299</span>
+                        </div>
+                        <p>Iced coffee blended with caramel, creamy and sweet.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-coffee">
+                        <span class="menu-category">Cold Coffee</span>
+                        <div class="card-top">
+                            <h3>Vegan Coffee</h3>
+                            <span class="price">₹239</span>
+                        </div>
+                        <p>Smooth, dairy-free coffee made with plant-based milk.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-brew">
+                        <span class="menu-category">Cold Brew</span>
+                        <div class="card-top">
+                            <h3>Cold Drip Aged Cold Brew</h3>
+                            <span class="price">₹199</span>
+                        </div>
+                        <p>Smooth, rich cold brew aged for a deeper flavour.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-brew">
+                        <span class="menu-category">Cold Brew</span>
+                        <div class="card-top">
+                            <h3>Whiskey Barrel Aged Cold Brew</h3>
+                            <span class="price">₹199</span>
+                        </div>
+                        <p>Infused with whiskey-barrel notes. Non-alcoholic.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-brew">
+                        <span class="menu-category">Cold Brew</span>
+                        <div class="card-top">
+                            <h3>Rum Barrel Aged Cold Brew</h3>
+                            <span class="price">₹199</span>
+                        </div>
+                        <p>Infused with rum-barrel notes. Non-alcoholic.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-brew">
+                        <span class="menu-category">Cold Brew</span>
+                        <div class="card-top">
+                            <h3>Lemonade Aged Cold Brew</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>Refreshing lemonade with aged cold brew.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-brew">
+                        <span class="menu-category">Cold Brew</span>
+                        <div class="card-top">
+                            <h3>Orange Aged Cold Brew</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>Aged cold brew with a zesty orange twist.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-brew">
+                        <span class="menu-category">Cold Brew</span>
+                        <div class="card-top">
+                            <h3>Cranberry Cold Brew</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>Bold cold brew paired with tangy cranberry.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card cold-brew">
+                        <span class="menu-category">Cold Brew</span>
+                        <div class="card-top">
+                            <h3>Vietnamese Cold Brew</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>Strong cold brew sweetened with condensed milk.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card hot-chocolate">
+                        <span class="menu-category">Hot Chocolate</span>
+                        <div class="card-top">
+                            <h3>Classic Chocolate</h3>
+                            <span class="price">₹239</span>
+                        </div>
+                        <p>The original. Available hot or cold.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card hot-chocolate">
+                        <span class="menu-category">Hot Chocolate</span>
+                        <div class="card-top">
+                            <h3>Hazelnut Chocolate</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>Chocolate with hazelnut. Hot or cold.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card hot-chocolate">
+                        <span class="menu-category">Hot Chocolate</span>
+                        <div class="card-top">
+                            <h3>Orange Chocolate</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>Chocolate with a hint of orange. Hot or cold.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card hot-chocolate">
+                        <span class="menu-category">Hot Chocolate</span>
+                        <div class="card-top">
+                            <h3>Strawberry Chocolate</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>Chocolate with strawberry. Hot or cold.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card hot-chocolate">
+                        <span class="menu-category">Hot Chocolate</span>
+                        <div class="card-top">
+                            <h3>Irish Chocolate</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>Chocolate with Irish flavour. Hot or cold.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card hot-chocolate">
+                        <span class="menu-category">Hot Chocolate</span>
+                        <div class="card-top">
+                            <h3>Belgium Chocolate</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>Rich Belgian-style chocolate. Hot or cold.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card hot-chocolate">
+                        <span class="menu-category">Hot Chocolate</span>
+                        <div class="card-top">
+                            <h3>Cinnamon Chocolate</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>Warm cinnamon and chocolate. Hot or cold.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card hot-chocolate">
+                        <span class="menu-category">Hot Chocolate</span>
+                        <div class="card-top">
+                            <h3>Tropical Roast Chocolate</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>A tropical twist on hot chocolate. Hot or cold.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Sandwich</span>
+                        <div class="card-top">
+                            <h3>Paneer Tikka Sandwich</h3>
+                            <span class="price">₹309</span>
+                        </div>
+                        <p>Served with chips and cocktail sauce.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Sandwich</span>
+                        <div class="card-top">
+                            <h3>The Greatest Grilled Cheese</h3>
+                            <span class="price">₹359</span>
+                        </div>
+                        <p>Loaded cheese sandwich with chips and cocktail sauce.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Sandwich</span>
+                        <div class="card-top">
+                            <h3>Peri-Peri Chicken Sandwich</h3>
+                            <span class="price">₹339</span>
+                        </div>
+                        <p>Served with chips and cocktail sauce.</p>
+                        <span class="tag non-veg">Non-veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Sandwich</span>
+                        <div class="card-top">
+                            <h3>Chicken Tikka Sandwich</h3>
+                            <span class="price">₹359</span>
+                        </div>
+                        <p>Served with chips and cocktail sauce.</p>
+                        <span class="tag non-veg">Non-veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Garlic Bread</span>
+                        <div class="card-top">
+                            <h3>Cheese Garlic Bread</h3>
+                            <span class="price">₹229</span>
+                        </div>
+                        <p>4 pieces, served with cocktail sauce.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Garlic Bread</span>
+                        <div class="card-top">
+                            <h3>Garlic &amp; Parmesan</h3>
+                            <span class="price">₹249</span>
+                        </div>
+                        <p>4 pieces, served with cocktail sauce.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Garlic Bread</span>
+                        <div class="card-top">
+                            <h3>Classic Tomato Bruschetta</h3>
+                            <span class="price">₹239</span>
+                        </div>
+                        <p>Served with cocktail sauce.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Garlic Bread</span>
+                        <div class="card-top">
+                            <h3>Mushroom Bruschetta</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>Served with cocktail sauce.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Chinese</span>
+                        <div class="card-top">
+                            <h3>Corn Salt Pepper</h3>
+                            <span class="price">₹249</span>
+                        </div>
+                        <p>Crispy corn tossed with salt and pepper.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Chinese</span>
+                        <div class="card-top">
+                            <h3>Chilli Paneer Dry</h3>
+                            <span class="price">₹279</span>
+                        </div>
+                        <p>Paneer tossed in a spicy chilli sauce.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Chinese</span>
+                        <div class="card-top">
+                            <h3>Crispy Honey Chilli Potato</h3>
+                            <span class="price">₹279</span>
+                        </div>
+                        <p>Sweet, spicy and crunchy.</p>
+                        <span class="tag">Veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Chinese</span>
+                        <div class="card-top">
+                            <h3>Chilli Chicken Dry</h3>
+                            <span class="price">₹299</span>
+                        </div>
+                        <p>Chicken tossed in a spicy chilli sauce.</p>
+                        <span class="tag non-veg">Non-veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Omelette</span>
+                        <div class="card-top">
+                            <h3>Sunny Side Up</h3>
+                            <span class="price">₹189</span>
+                        </div>
+                        <p>Served with veggies, bread and hummus.</p>
+                        <span class="tag non-veg">Non-veg</span>
+                    </article>
+                    <article class="card menu-card food">
+                        <span class="menu-category">Omelette</span>
+                        <div class="card-top">
+                            <h3>Masala Omelette</h3>
+                            <span class="price">₹229</span>
+                        </div>
+                        <p>Served with veggies, bread and hummus.</p>
+                        <span class="tag non-veg">Non-veg</span>
+                    </article>
+                </div>
+
+                <p class="menu-note">Prices are from the cafe's menu card and may change. Please confirm at the cafe.</p>
+            </div>
+        </section>
+
+        <!-- ========== ADD-ONS TABLE ========== -->
+        <section class="section section-light">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="eyebrow">Make it yours</span>
+                    <h2>Add-ons</h2>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>For</th>
+                                <th>Add-on</th>
+                                <th>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td rowspan="5">Cold coffee flavours</td>
+                                <td>Hazelnut</td>
+                                <td rowspan="5">₹45 each</td>
+                            </tr>
+                            <tr>
+                                <td>Caramel</td>
+                            </tr>
+                            <tr>
+                                <td>Vanilla</td>
+                            </tr>
+                            <tr>
+                                <td>Irish</td>
+                            </tr>
+                            <tr>
+                                <td>Tiramisu</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="5">Hot chocolate</td>
+                                <td>Whipped cream</td>
+                                <td rowspan="5">₹60 each</td>
+                            </tr>
+                            <tr>
+                                <td>Soy milk</td>
+                            </tr>
+                            <tr>
+                                <td>Extra shot</td>
+                            </tr>
+                            <tr>
+                                <td>Almond milk</td>
+                            </tr>
+                            <tr>
+                                <td>Coconut milk</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CTA BAND ========== -->
+        <section class="cta-band">
+            <div class="container">
+                <h2>Hungry already?</h2>
+                <p>Book your table and we'll have it ready.</p>
+                <div class="button-row">
+                    <a href="contact.html" class="btn btn-dark">Book a Table</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-brand">
+                    <img src="images/logo.webp" alt="Cafe Buddy's Espresso logo" width="52" height="52">
+                    <h2 class="footer-title">Cafe Buddy's Espresso</h2>
+                </div>
+                <p>Not just coffee, it's a vibe. Specialty cold coffee, hot chocolate and comfort food on Boring Road, Patna.</p>
+                <p><a href="https://www.instagram.com/cafebuddysespresso_patna/">Instagram: @cafebuddysespresso_patna</a></p>
+            </div>
+            <div>
+                <h2 class="footer-title">Visit</h2>
+                <ul>
+                    <li>House no. 35/D, opp. SK Puri Park, Boring Road, Patna</li>
+                    <li>Every day, 10 AM – 1 AM</li>
+                    <li><a href="tel:+919971980493">+91 99719 80493</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="footer-title">Explore</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Book a Table</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 Cafe Buddy's Espresso, Patna · Website made by Rohit Pandey as a student project, with the cafe's permission.</p>
+        </div>
+    </footer>
+
+    <!-- Sticky call-to-action, always visible -->
+    <a href="https://wa.me/919971980493" class="float-btn">💬 WhatsApp us</a>
+
+    <script src="script.js"></script>
+</body>
+</html>

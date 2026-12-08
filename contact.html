@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Table | Cafe Buddy's Espresso, Patna</title>
+    <!-- Google Font for headings (normal and italic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap">
+    <!-- Our one external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.webp">
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <img src="images/logo.webp" alt="Cafe Buddy's Espresso logo" width="44" height="44">
+                <span class="brand-name">Cafe Buddy's Espresso <span>BORING ROAD · PATNA</span></span>
+            </a>
+            <button type="button" class="menu-toggle" id="menu-toggle">☰ Menu</button>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="btn btn-primary active">Book a Table</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ========== PAGE BANNER WITH PHOTO ========== -->
+        <section class="page-banner">
+            <img class="banner-bg" src="images/banner-book.webp" alt="Tables ready inside the cafe" width="1200" height="504">
+            <div class="container banner-content">
+                <span class="eyebrow">Reservations</span>
+                <h1>Book Your <span class="accent">Table</span></h1>
+                <p>Fill in your details, check them, and send your booking to us on WhatsApp.</p>
+            </div>
+        </section>
+
+        <!-- ========== BOOKING FORM + CONTACT INFO ========== -->
+        <section class="section">
+            <div class="container contact-grid">
+
+                <!-- The form sends the booking as a WhatsApp message to the cafe -->
+                <form class="card form-card" id="booking-form" action="https://wa.me/919971980493">
+                    <h2>Your booking</h2>
+                    <p class="form-hint">All fields marked * are required.</p>
+                    <br>
+
+                    <div class="form-group">
+                        <label for="guest-name">Your name *</label>
+                        <input type="text" id="guest-name" name="guest-name" minlength="2" maxlength="40" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guest-phone">Phone number (10 digits) *</label>
+                        <input type="text" id="guest-phone" name="guest-phone" minlength="10" maxlength="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guest-count">Number of guests *</label>
+                        <input type="number" id="guest-count" name="guest-count" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guest-when">Preferred date and time *</label>
+                        <input type="text" id="guest-when" name="guest-when" maxlength="40" required>
+                        <p class="form-hint">For example: Saturday 14 Dec, 8 PM</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Occasion *</label>
+                        <div class="choice-group">
+                            <label class="choice"><input type="radio" name="occasion" value="Casual hangout" required> Casual</label>
+                            <label class="choice"><input type="radio" name="occasion" value="Birthday"> Birthday</label>
+                            <label class="choice"><input type="radio" name="occasion" value="Date"> Date</label>
+                            <label class="choice"><input type="radio" name="occasion" value="Group outing"> Group</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="consent">
+                            <input type="checkbox" name="whatsapp-ok" value="yes" required>
+                            I'm happy to get my booking confirmation on WhatsApp. *
+                        </label>
+                    </div>
+
+                    <!-- Hidden field: JavaScript writes the WhatsApp message here.
+                         WhatsApp reads the field called "text". -->
+                    <input type="text" id="whatsapp-text" name="text" class="hidden" required>
+
+                    <p class="form-message hidden" id="form-message"></p>
+
+                    <div class="form-buttons">
+                        <button type="button" class="btn btn-dark" id="check-btn">Check my booking</button>
+                        <button type="submit" class="btn btn-primary hidden" id="send-btn">Send on WhatsApp</button>
+                    </div>
+                </form>
+
+                <!-- Contact details -->
+                <div class="card form-card">
+                    <img class="contact-photo" src="images/photo-celebrate.webp" alt="A birthday-style balloon setup at Buddy's" width="598" height="660">
+                    <h2>Reach us</h2>
+                    <ul class="info-list">
+                        <li>
+                            <span class="icon">📞</span>
+                            <div><strong>Call</strong><a href="tel:+919971980493">+91 99719 80493</a></div>
+                        </li>
+                        <li>
+                            <span class="icon">💬</span>
+                            <div><strong>WhatsApp</strong><a href="https://wa.me/919971980493">Chat with us</a></div>
+                        </li>
+                        <li>
+                            <span class="icon">📍</span>
+                            <div><strong>Address</strong>House no. 35/D, opposite SK Puri Park, Boring Road, Patna, Bihar 800001</div>
+                        </li>
+                        <li>
+                            <span class="icon">🕙</span>
+                            <div><strong>Hours</strong>Every day, 10 AM to 1 AM</div>
+                        </li>
+                        <li>
+                            <span class="icon">📸</span>
+                            <div><strong>Instagram</strong><a href="https://www.instagram.com/cafebuddysespresso_patna/">@cafebuddysespresso_patna</a></div>
+                        </li>
+                    </ul>
+                    <div class="button-row">
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Cafe+Buddy%27s+Espresso+Sri+Krishna+Puri+Patna" class="btn btn-primary">Open in Google Maps</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-brand">
+                    <img src="images/logo.webp" alt="Cafe Buddy's Espresso logo" width="52" height="52">
+                    <h2 class="footer-title">Cafe Buddy's Espresso</h2>
+                </div>
+                <p>Not just coffee, it's a vibe. Specialty cold coffee, hot chocolate and comfort food on Boring Road, Patna.</p>
+                <p><a href="https://www.instagram.com/cafebuddysespresso_patna/">Instagram: @cafebuddysespresso_patna</a></p>
+            </div>
+            <div>
+                <h2 class="footer-title">Visit</h2>
+                <ul>
+                    <li>House no. 35/D, opp. SK Puri Park, Boring Road, Patna</li>
+                    <li>Every day, 10 AM – 1 AM</li>
+                    <li><a href="tel:+919971980493">+91 99719 80493</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="footer-title">Explore</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Book a Table</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 Cafe Buddy's Espresso, Patna · Website made by Rohit Pandey as a student project, with the cafe's permission.</p>
+        </div>
+    </footer>
+
+    <!-- Sticky call-to-action, always visible -->
+    <a href="https://wa.me/919971980493" class="float-btn">💬 WhatsApp us</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
